@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Thomas Lemaitre&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 31, Total Commits  : 2271, Total PRs: 251, Total Issues: 130, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 31, Total Commits  : 2272, Total PRs: 251, Total Issues: 130, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 68.55882389674368;
+        stroke-dashoffset: 68.55280940233027;
       }
     }
   
